@@ -1,0 +1,14 @@
+# Virtualenv
+.venv/
+
+# Evaluation reports: a single full FRAMES report is ~400 MB. The recipes in
+# week2_baselines.py are what make the results reproducible; regenerate reports
+# with `python week2_baselines.py full`.
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Project docs stay local: only the code and recipes need to be public.
+docs/
